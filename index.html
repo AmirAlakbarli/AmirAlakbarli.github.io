@@ -14,7 +14,7 @@
   <meta property="og:type" content="profile">
   <meta property="og:site_name" content="Amir Alakbarli">
   <meta property="og:title" content="Amir Alakbarli — AI Engineer">
-  <meta property="og:description" content="Computer vision and LLM/VLM systems for satellite, aerial and ground-level imagery. Selected work, publications and awards.">
+  <meta property="og:description" content="AI Engineer specializing in computer vision and machine learning for satellite, aerial and ground-level imagery. Projects, experience, publications and honors.">
   <meta property="og:url" content="https://amiralakbarli.github.io/">
   <meta property="og:image" content="https://amiralakbarli.github.io/assets/img/og-image.png">
   <meta property="og:image:width" content="1200">
@@ -51,7 +51,6 @@
     })();
   </script>
   <script src="/assets/js/main.js" defer></script>
-  <script src="/assets/js/viewer.js" defer></script>
 
   <script type="application/ld+json">
   {
@@ -134,12 +133,12 @@
       <nav class="site-nav" id="site-nav" aria-label="Primary">
         <ul>
           <li><a href="#about">About</a></li>
-          <li><a href="#work">Work</a></li>
+          <li><a href="#work">Projects</a></li>
           <li><a href="#experience">Experience</a></li>
           <li><a href="#publications">Publications</a></li>
           <li><a href="#awards">Awards</a></li>
           <li><a href="#contact">Contact</a></li>
-          <li class="nav-resume"><a href="/assets/Amir_Alakbarli_Resume.pdf" download><svg class="icon"><use href="#i-download"/></svg>Download resume (PDF)</a></li>
+          <li class="nav-resume"><a href="/assets/Amir_Alakbarli_Resume.pdf" download><svg class="icon"><use href="#i-download"/></svg>Download CV (PDF)</a></li>
         </ul>
       </nav>
 
@@ -149,7 +148,7 @@
           <svg class="icon i-sun" aria-hidden="true"><use href="#i-sun"/></svg>
         </button>
         <a class="btn btn-ghost btn-sm resume-btn" href="/assets/Amir_Alakbarli_Resume.pdf" download>
-          <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>Resume
+          <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>CV
         </a>
         <button class="icon-btn menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
           <svg class="icon i-menu" aria-hidden="true"><use href="#i-menu"/></svg>
@@ -164,46 +163,26 @@
     <section class="hero" aria-labelledby="hero-title">
       <div class="container hero-grid">
         <div class="hero-copy">
-          <p class="hero-kicker">
-            <picture>
-              <source type="image/webp" srcset="/assets/img/amir-avatar-256.webp">
-              <img src="/assets/img/amir-avatar-256.jpg" width="34" height="34" alt="">
-            </picture>
-            <span>AI Engineer · Baku, Azerbaijan</span>
-          </p>
+          <p class="hero-kicker"><span class="dot" aria-hidden="true"></span><span>AI Engineer · Baku, Azerbaijan</span></p>
           <h1 id="hero-title" class="hero-title">Amir Alakbarli</h1>
-          <p class="hero-lead">I build computer vision and LLM/VLM systems for <em>satellite, aerial and ground-level imagery</em> — from segmentation and object detection to visual search and conversational assistants.</p>
-          <p class="hero-sub">AI Engineer at <strong>Datazen Solution</strong> and a data systems specialist with the <strong>FAO</strong>. Previously at <strong>Azercosmos</strong>, the Space Agency of Azerbaijan.</p>
+          <p class="hero-lead">AI Engineer specializing in computer vision and machine learning for <em>satellite, aerial and ground-level imagery</em>, with experience in visual similarity search, object detection, segmentation and LLM/VLM applications.</p>
+          <p class="hero-sub">AI Engineer at <strong>Datazen Solution</strong> and National Agricultural Data Systems &amp; Indicators Specialist at <strong>FAO</strong>. Previously AI Engineer at <strong>Azercosmos</strong>, the Space Agency of Azerbaijan. BSc in Computer Science with Honors.</p>
           <div class="hero-cta">
-            <a class="btn btn-primary" href="#work">See selected work <svg class="icon" aria-hidden="true"><use href="#i-arrow-down"/></svg></a>
-            <a class="btn btn-ghost" href="/assets/Amir_Alakbarli_Resume.pdf" download><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>Download resume <span class="btn-note">PDF</span></a>
+            <a class="btn btn-primary" href="/assets/Amir_Alakbarli_Resume.pdf" download><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>Download CV <span class="btn-note">PDF</span></a>
+            <a class="btn btn-ghost" href="#work">View projects <svg class="icon" aria-hidden="true"><use href="#i-arrow-down"/></svg></a>
           </div>
           <ul class="social" aria-label="Profiles">
-            <li><a href="https://github.com/AmirAlakbarli" target="_blank" rel="noopener noreferrer"><svg class="icon icon-fill" aria-hidden="true"><use href="#i-github"/></svg>GitHub<span class="sr-only"> (opens in a new tab)</span></a></li>
             <li><a href="https://www.linkedin.com/in/amiralakbarli/" target="_blank" rel="noopener noreferrer"><svg class="icon icon-fill" aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn<span class="sr-only"> (opens in a new tab)</span></a></li>
+            <li><a href="https://github.com/AmirAlakbarli" target="_blank" rel="noopener noreferrer"><svg class="icon icon-fill" aria-hidden="true"><use href="#i-github"/></svg>GitHub<span class="sr-only"> (opens in a new tab)</span></a></li>
             <li><a href="mailto:emirelekberli@gmail.com"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>emirelekberli@gmail.com</a></li>
           </ul>
         </div>
 
-        <figure class="viewer" aria-labelledby="viewer-caption">
-          <div class="viewer-bar">
-            <span class="viewer-dots" aria-hidden="true"><span></span><span></span><span></span></span>
-            <span class="viewer-file" id="viewer-file">tile_0000.tif · segmentation</span>
-            <button class="viewer-btn" id="viewer-regen" type="button">
-              <svg class="icon" aria-hidden="true"><use href="#i-refresh"/></svg>New tile
-            </button>
-          </div>
-          <div class="viewer-stage">
-            <canvas id="viewer-canvas" role="img" aria-label="Animated illustration: a generated satellite-style landscape is scanned; water bodies are highlighted in cyan and crop fields are boxed in amber."></canvas>
-          </div>
-          <div class="viewer-foot">
-            <ul class="legend">
-              <li><span class="sw sw-seg" aria-hidden="true"></span>water mask</li>
-              <li><span class="sw sw-det" aria-hidden="true"></span>wheat field</li>
-            </ul>
-            <span class="viewer-status" id="viewer-status" aria-live="polite">scanning…</span>
-          </div>
-          <figcaption class="viewer-caption" id="viewer-caption">Illustration: a procedurally generated landscape with its water mask and field boxes, drawn live in your browser.</figcaption>
+        <figure class="hero-portrait">
+          <picture>
+            <source type="image/webp" srcset="/assets/img/amir-alakbarli-480.webp 480w, /assets/img/amir-alakbarli-720.webp 720w" sizes="(max-width: 980px) 300px, 400px">
+            <img src="/assets/img/amir-alakbarli-720.jpg" srcset="/assets/img/amir-alakbarli-480.jpg 480w, /assets/img/amir-alakbarli-720.jpg 720w" sizes="(max-width: 980px) 300px, 400px" width="720" height="900" alt="Portrait of Amir Alakbarli" fetchpriority="high" decoding="async">
+          </picture>
         </figure>
       </div>
 
@@ -234,30 +213,22 @@
       <div class="container about-grid">
         <div class="about-copy">
           <div class="section-head" data-reveal>
-            <p class="eyebrow"><span class="eyebrow-idx">01</span>About</p>
-            <h2 id="about-title" class="section-title">Turning pixels into <em>decisions</em>.</h2>
+            <h2 id="about-title" class="section-title">About</h2>
           </div>
           <div class="prose" data-reveal>
-            <p>I'm an AI engineer based in Baku, Azerbaijan. I work on problems where the input is an image of the world — a satellite pass, an aerial survey, a street-level photo — and the output has to be something people can act on.</p>
-            <p>From 2024 to 2026 I was at <strong>Azercosmos</strong>, the Space Agency of Azerbaijan, building segmentation and detection models for water bodies, forests, wheat fields, cars and buildings, mapping floods from Sentinel-1 radar imagery, and engineering Gemini-powered chatbots for the Platerra and FarmerApp platforms. Today at <strong>Datazen Solution</strong> I build visual similarity search and vision-language solutions for aerial and ground-level imagery, and with the <strong>FAO</strong> I developed the farmer scoring system for Azerbaijan's Ministry of Agriculture.</p>
-            <p>My foundations are algorithms and mathematics: I graduated with the highest CGPA in my Computer Science class, reached the ICPC Northern Eurasia Finals, and won a bronze medal at the Republican Mathematics Olympiad. I also love teaching — I've led sections for Stanford's <em>Code in Place</em> and <em>Probability for AI</em> programs and taught algorithms and machine learning at Tech Academy.</p>
+            <p>I am an AI Engineer based in Baku, Azerbaijan, working on computer vision and machine learning systems for satellite, aerial and ground-level imagery.</p>
+            <p>At <strong>Datazen Solution</strong>, I build visual similarity search and vision-language solutions for aerial and ground-level imagery. In parallel, as a National Agricultural Data Systems &amp; Indicators Specialist with the Food and Agriculture Organization of the United Nations (<strong>FAO</strong>), I developed the farmer scoring system for Azerbaijan's Ministry of Agriculture. From 2024 to 2026, at <strong>Azercosmos</strong>, the Space Agency of Azerbaijan, I developed segmentation and detection models for water bodies, forests, crops, vehicles and buildings, detected flooded areas in Sentinel-1 SAR imagery, and engineered Gemini-based chatbots for the Platerra and FarmerApp platforms.</p>
+            <p>I hold a BSc in Computer Science with an Honors Diploma, graduating with the highest CGPA in my class (97.53/100). I received an Honorable Mention at the ICPC Northern Eurasia Finals and a bronze medal at the Republican Mathematics Olympiad, have co-authored three conference papers on satellite image analysis, and have served as a Section Leader for Stanford's <em>Code in Place</em> and <em>Probability for AI</em> programs.</p>
           </div>
         </div>
 
         <aside class="about-side" aria-label="Quick facts" data-reveal>
-          <figure class="portrait">
-            <picture>
-              <source type="image/webp" srcset="/assets/img/amir-alakbarli-480.webp 480w, /assets/img/amir-alakbarli-720.webp 720w" sizes="(max-width: 560px) 260px, (max-width: 900px) 220px, 320px">
-              <img src="/assets/img/amir-alakbarli-480.jpg" srcset="/assets/img/amir-alakbarli-480.jpg 480w, /assets/img/amir-alakbarli-720.jpg 720w" sizes="(max-width: 560px) 260px, (max-width: 900px) 220px, 320px" width="480" height="600" alt="Portrait of Amir Alakbarli in a navy suit against a light blue background" loading="lazy" decoding="async">
-            </picture>
-            <span class="portrait-frame" aria-hidden="true"></span>
-            <span class="portrait-label" aria-hidden="true">ai_engineer 0.99</span>
-          </figure>
           <dl class="facts">
-            <div><dt>Now</dt><dd>AI Engineer, Datazen Solution<span>since Oct 2026</span></dd></div>
+            <div><dt>Current</dt><dd>AI Engineer, Datazen Solution<span>since Oct 2026</span></dd></div>
             <div><dt>Also</dt><dd>National Agricultural Data Systems &amp; Indicators Specialist, FAO<span>since Jul 2026</span></dd></div>
-            <div><dt>Based</dt><dd>Baku, Azerbaijan<span>UTC+4</span></dd></div>
-            <div><dt>Speaks</dt><dd>Azerbaijani (native), English (C1), Turkish (C1)</dd></div>
+            <div><dt>Location</dt><dd>Baku, Azerbaijan<span>UTC+4</span></dd></div>
+            <div><dt>Languages</dt><dd>Azerbaijani (native), English (C1), Turkish (C1)</dd></div>
+            <div><dt>Education</dt><dd>BSc Computer Science, Honors<span>CGPA 97.53 / 100</span></dd></div>
           </dl>
         </aside>
       </div>
@@ -267,16 +238,15 @@
     <section class="section" id="work" aria-labelledby="work-title">
       <div class="container">
         <div class="section-head" data-reveal>
-          <p class="eyebrow"><span class="eyebrow-idx">02</span>Selected work</p>
-          <h2 id="work-title" class="section-title">Projects, with the <em>numbers</em>.</h2>
-          <p class="section-intro">Most of what I build is proprietary, so here is what I can share: the problem, the approach and the results.</p>
+          <h2 id="work-title" class="section-title">Selected Projects</h2>
+          <p class="section-intro">A selection of industry and research projects. Code and data from industry work are proprietary; reported figures come from the corresponding publications and project evaluations.</p>
         </div>
 
         <div class="work-grid">
           <article class="card work-card featured" data-reveal>
             <div>
               <p class="featured-badge"><svg class="icon" aria-hidden="true"><use href="#i-scan"/></svg>Featured · Datazen Solution · 2026</p>
-              <h3 class="work-title">Visual similarity search at millisecond scale</h3>
+              <h3 class="work-title">Domain-specific visual similarity search</h3>
               <p class="work-desc">A domain-specific image retrieval system built with PyTorch, Qdrant and FastAPI. I benchmarked eight embedding models — three DINOv3 variants, DINOv2, SigLIP2, CLIP, ResNet-50 and a color-histogram baseline — to choose the representation, and designed an incremental vector index for fast retrieval.</p>
               <ul class="tags" aria-label="Technologies">
                 <li>PyTorch</li><li>Qdrant</li><li>FastAPI</li><li>DINOv3</li><li>SigLIP2</li><li>CLIP</li>
@@ -355,7 +325,7 @@
               <p class="work-meta">Azercosmos · 2025–2026</p>
             </div>
             <h3 class="work-title">Flood mapping with Sentinel-1 SAR</h3>
-            <p class="work-desc">A deep-learning model that detects flooded areas in synthetic-aperture radar imagery, on top of automated pipelines that process large SAR scenes using backscatter physics. Radar sees through cloud, so floods can be mapped even when optical satellites can't see the ground.</p>
+            <p class="work-desc">A deep-learning model that detects flooded areas in synthetic-aperture radar imagery, on top of automated pipelines that process large SAR scenes using backscatter physics. Because radar penetrates cloud cover, flooding can be mapped when optical imagery is unavailable.</p>
             <ul class="tags work-foot" aria-label="Technologies">
               <li>Sentinel-1</li><li>SAR</li><li>Deep learning</li><li>Disaster monitoring</li>
             </ul>
@@ -392,8 +362,7 @@
     <section class="section" id="experience" aria-labelledby="experience-title">
       <div class="container">
         <div class="section-head" data-reveal>
-          <p class="eyebrow"><span class="eyebrow-idx">03</span>Experience</p>
-          <h2 id="experience-title" class="section-title">Where I've <em>worked</em>.</h2>
+          <h2 id="experience-title" class="section-title">Professional Experience</h2>
         </div>
 
         <ol class="timeline">
@@ -463,7 +432,7 @@
         </ol>
 
         <div class="teaching">
-          <h3 class="sub-title" data-reveal>Teaching &amp; mentoring</h3>
+          <h3 class="sub-title" data-reveal>Teaching &amp; Mentoring</h3>
           <div class="teach-grid">
             <article class="card teach-card" data-reveal>
               <p class="teach-when">Oct – Nov 2026 · Online</p>
@@ -499,8 +468,7 @@
     <section class="section" id="skills" aria-labelledby="skills-title">
       <div class="container">
         <div class="section-head" data-reveal>
-          <p class="eyebrow"><span class="eyebrow-idx">04</span>Skills</p>
-          <h2 id="skills-title" class="section-title">The <em>toolbox</em>.</h2>
+          <h2 id="skills-title" class="section-title">Technical Skills</h2>
         </div>
         <div class="skills-grid" data-reveal>
           <div class="skill-group">
@@ -547,8 +515,7 @@
     <section class="section" id="publications" aria-labelledby="publications-title">
       <div class="container">
         <div class="section-head" data-reveal>
-          <p class="eyebrow"><span class="eyebrow-idx">05</span>Publications</p>
-          <h2 id="publications-title" class="section-title">Research &amp; <em>papers</em>.</h2>
+          <h2 id="publications-title" class="section-title">Publications</h2>
         </div>
         <ol class="pubs" reversed>
           <li class="pub" data-reveal>
@@ -598,8 +565,7 @@
     <section class="section" id="awards" aria-labelledby="awards-title">
       <div class="container">
         <div class="section-head" data-reveal>
-          <p class="eyebrow"><span class="eyebrow-idx">06</span>Education &amp; awards</p>
-          <h2 id="awards-title" class="section-title">Education &amp; <em>honors</em>.</h2>
+          <h2 id="awards-title" class="section-title">Education &amp; Honors</h2>
         </div>
 
         <div class="edu-awards">
@@ -619,7 +585,7 @@
           </article>
 
           <div class="awards" data-reveal>
-            <h3 class="sub-title">Honors &amp; awards</h3>
+            <h3 class="sub-title">Honors &amp; Awards</h3>
             <ol class="award-list">
               <li class="award">
                 <span class="award-icon" aria-hidden="true"><svg class="icon"><use href="#i-trophy"/></svg></span>
@@ -697,9 +663,8 @@
     <section class="section" id="contact" aria-labelledby="contact-title">
       <div class="container">
         <div class="contact-card" data-reveal>
-          <p class="eyebrow"><span class="eyebrow-idx">07</span>Contact</p>
-          <h2 id="contact-title" class="contact-title">Let's build something that <em>sees</em>.</h2>
-          <p class="contact-text">Have a computer vision problem, a geospatial dataset or an LLM idea? I'm happy to talk — email is the fastest way to reach me.</p>
+          <h2 id="contact-title" class="contact-title">Contact</h2>
+          <p class="contact-text">I welcome inquiries about research collaborations and academic or professional opportunities. Email is the best way to reach me.</p>
           <div class="contact-actions">
             <a class="btn btn-primary btn-lg" href="mailto:emirelekberli@gmail.com"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>emirelekberli@gmail.com</a>
             <button class="btn btn-ghost btn-lg copy-btn" type="button" data-copy="emirelekberli@gmail.com">
@@ -709,7 +674,7 @@
           <ul class="contact-links" aria-label="Elsewhere">
             <li><a href="https://www.linkedin.com/in/amiralakbarli/" target="_blank" rel="noopener noreferrer"><svg class="icon icon-fill" aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn<span class="sr-only"> (opens in a new tab)</span></a></li>
             <li><a href="https://github.com/AmirAlakbarli" target="_blank" rel="noopener noreferrer"><svg class="icon icon-fill" aria-hidden="true"><use href="#i-github"/></svg>GitHub<span class="sr-only"> (opens in a new tab)</span></a></li>
-            <li><a href="/assets/Amir_Alakbarli_Resume.pdf" download><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>Resume (PDF)</a></li>
+            <li><a href="/assets/Amir_Alakbarli_Resume.pdf" download><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>CV (PDF)</a></li>
           </ul>
           <p class="contact-meta">
             <span><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Baku, Azerbaijan</span>

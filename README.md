@@ -15,8 +15,6 @@ index.html                  All page content (sections: hero, about, work, exper
 assets/css/style.css        Design tokens (light/dark themes), layout and components
 assets/js/main.js           Theme toggle, mobile menu, active nav, reveal-on-scroll,
                             copy-email button, Baku local time
-assets/js/viewer.js         Hero illustration: procedurally generated satellite-style
-                            tile with a water mask and field boxes
 assets/img/                 Portrait, avatar, Open Graph image, app icons
 assets/fonts/               Self-hosted Inter, Instrument Serif, JetBrains Mono (latin)
 assets/Amir_Alakbarli_Resume.pdf
