@@ -145,6 +145,14 @@
   /* ---------- Reveal on scroll (content stays visible without JS) ---------- */
   var revealEls = document.querySelectorAll('[data-reveal]');
   if ('IntersectionObserver' in window && !prefersReducedMotion.matches && revealEls.length) {
+    // Anything already on screen (or jumped to via a #hash) stays visible: only
+    // content that scrolls into view later is animated, so nothing flickers on load.
+    var pending = [];
+    revealEls.forEach(function (el) {
+      var r = el.getBoundingClientRect();
+      if (r.top < window.innerHeight && r.bottom > 0) el.classList.add('is-visible');
+      else pending.push(el);
+    });
     root.classList.add('reveal-on');
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
@@ -154,15 +162,7 @@
         }
       });
     }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
-    revealEls.forEach(function (el) { io.observe(el); });
-
-    // Anything already on screen (or jumped to via a #hash) shows immediately.
-    requestAnimationFrame(function () {
-      revealEls.forEach(function (el) {
-        var r = el.getBoundingClientRect();
-        if (r.top < window.innerHeight && r.bottom > 0) el.classList.add('is-visible');
-      });
-    });
+    pending.forEach(function (el) { io.observe(el); });
     // Before printing, show everything.
     window.addEventListener('beforeprint', function () {
       revealEls.forEach(function (el) { el.classList.add('is-visible'); });

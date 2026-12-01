@@ -17,7 +17,7 @@
   var GW = 200, GH = 160;            // generation grid (5:4, same as the stage)
   var SEG = [63, 224, 208];          // #3fe0d0
   var DET = '#ffc24b';
-  var SCAN_MS = 2600;
+  var SCAN_MS = 2000;
   var FIRST_SEED = 1994;
 
   var state = null;
