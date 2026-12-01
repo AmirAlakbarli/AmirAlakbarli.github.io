@@ -16,7 +16,7 @@ assets/css/style.css        Design tokens (light/dark themes), layout and compon
 assets/js/main.js           Theme toggle, mobile menu, active nav, reveal-on-scroll,
                             copy-email button, Baku local time
 assets/img/                 Portrait, avatar, Open Graph image, app icons
-assets/fonts/               Self-hosted Inter, Instrument Serif, JetBrains Mono (latin)
+assets/fonts/               Self-hosted Inter and JetBrains Mono (latin)
 assets/Amir_Alakbarli_Resume.pdf
 favicon.svg, favicon-32.png, apple-touch-icon.png, site.webmanifest
 robots.txt, sitemap.xml, .nojekyll
@@ -30,7 +30,7 @@ robots.txt, sitemap.xml, .nojekyll
 | Resume PDF | Replace `assets/Amir_Alakbarli_Resume.pdf` and keep the same file name |
 | Photo | Replace `assets/img/amir-alakbarli-480/720.{webp,jpg}` (4:5) and `amir-avatar-256.{webp,jpg}` (square) |
 | Colors and fonts | Tokens at the top of `assets/css/style.css` (`:root` for light, `[data-theme="dark"]` for dark) |
-| Social preview image | `assets/img/og-image-v2.png` (1200×630) |
+| Social preview image | `assets/img/og-image-v3.png` (1200×630) |
 | Search engines | Update `<lastmod>` in `sitemap.xml` after big changes |
 
 ## Preview locally
@@ -46,6 +46,6 @@ Commit and push to `main`. GitHub Pages publishes the update within a minute or 
 
 ## Credits
 
-Fonts: [Inter](https://rsms.me/inter/), [Instrument Serif](https://github.com/Instrument/instrument-serif) and [JetBrains Mono](https://www.jetbrains.com/lp/mono/), all under the SIL Open Font License. Icons are drawn in the style of [Lucide](https://lucide.dev) (ISC). The GitHub and LinkedIn marks come from [Simple Icons](https://simpleicons.org) (CC0).
+Fonts: [Inter](https://rsms.me/inter/) and [JetBrains Mono](https://www.jetbrains.com/lp/mono/), both under the SIL Open Font License. Icons are drawn in the style of [Lucide](https://lucide.dev) (ISC). The GitHub and LinkedIn marks come from [Simple Icons](https://simpleicons.org) (CC0).
 
 Content © Amir Alakbarli. All rights reserved.
