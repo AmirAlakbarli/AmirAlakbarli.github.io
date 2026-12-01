@@ -30,7 +30,7 @@ robots.txt, sitemap.xml, .nojekyll
 | Resume PDF | Replace `assets/Amir_Alakbarli_Resume.pdf` and keep the same file name |
 | Photo | Replace `assets/img/amir-alakbarli-480/720.{webp,jpg}` (4:5) and `amir-avatar-256.{webp,jpg}` (square) |
 | Colors and fonts | Tokens at the top of `assets/css/style.css` (`:root` for light, `[data-theme="dark"]` for dark) |
-| Social preview image | `assets/img/og-image.png` (1200×630) |
+| Social preview image | `assets/img/og-image-v2.png` (1200×630) |
 | Search engines | Update `<lastmod>` in `sitemap.xml` after big changes |
 
 ## Preview locally
