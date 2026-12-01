@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found — Amir Alakbarli</title>
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="preload" href="/assets/fonts/instrument-serif-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <script>
+    (function () {
+      var d = document.documentElement, t = null;
+      d.classList.remove('no-js');
+      d.classList.add('js');
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (t !== 'light' && t !== 'dark') {
+        t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      d.setAttribute('data-theme', t);
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header is-scrolled">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+          <rect class="bm-bg" x=".5" y=".5" width="31" height="31" rx="9"/>
+          <path class="bm-br" d="M8 12.5V8h4.5m7 0H24v4.5m0 7V24h-4.5m-7 0H8v-4.5"/>
+          <circle class="bm-dot" cx="16" cy="16" r="3.6"/>
+        </svg>
+        <span class="brand-name">Amir Alakbarli</span>
+      </a>
+    </div>
+  </header>
+  <main class="container notfound">
+    <div>
+      <p class="notfound-code">Error 404 · no detections</p>
+      <h1>This tile isn't in the dataset.</h1>
+      <p>The page you were looking for doesn't exist or has moved. The homepage has everything: work, experience, publications and contact details.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="/">Back to the homepage</a>
+        <a class="btn btn-ghost" href="/#contact">Contact Amir</a>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
